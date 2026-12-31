@@ -1,6 +1,6 @@
 # Python Number Guessing Game
 
-## Project Overview
+# Project Overview
 
 The Python Number Guessing Game is a simple interactive command-line game developed using Python.
 
@@ -12,7 +12,8 @@ The game also features a scoring system and replay functionality.
 
 This project is part of my practical programming development journey, where I apply Python concepts through hands-on projects.
 
-## How to Play
+
+# How to Play
 
 1. Run the Python application.
 2. The game generates a random secret number between 0 and 99.
@@ -23,7 +24,8 @@ This project is part of my practical programming development journey, where I ap
 7. Earn a score based on the number of attempts used.
 8. Choose whether to play another round or exit.
 
-## Game Rules
+
+# Game Rules
 
 - The secret number is randomly generated between 0 and 99.
 - Players have a maximum of 10 valid attempts per round.
@@ -33,23 +35,25 @@ This project is part of my practical programming development journey, where I ap
 - Invalid entries do not consume an attempt.
 - Players receive feedback after every valid incorrect guess.
 
-## Hint System
+
+# Hint System
 
 The game uses four proximity levels to help players estimate how close they are to the secret number.
 
-| Difference | Hint |
-|---|---|
-| 1–5 | Very Close! |
-| 6–15 | Getting close! |
-| 16–30 | Getting Warmer |
-| 31–99 | Far away! |
+Difference          | Hint 
+
+1–5                 | Very Close
+6–15                | Getting close
+16–30               | Getting Warmer 
+31–99               | Far away
 
 The game also displays:
 
-- **Too High:** Your guess is greater than the secret number.
-- **Too Low:** Your guess is smaller than the secret number.
+- Too High: Your guess is greater than the secret number.
+- Too Low: Your guess is smaller than the secret number.
 
-## Scoring System
+
+# Scoring System
 
 Players earn points based on how quickly they guess the secret number.
 
@@ -61,12 +65,14 @@ A correct guess on the first attempt earns 100 points. Each unsuccessful valid a
 
 Players who guess correctly on their tenth attempt earn 10 points.
 
-## Technologies Used
+
+# Technologies Used
 
 - Python 3
 - Python Standard Library (`random` module)
 
-## Python Concepts Practised
+
+# Python Concepts Practiced
 
 This project provides practical experience with:
 
@@ -81,20 +87,22 @@ This project provides practical experience with:
 - Boolean expressions.
 - String formatting.
 
-## How to Run the Game
 
-### Requirements
+# How to Run the Game
+
+Requirements
 
 - Python 3 installed on your computer.
 
-### Instructions
+
+# Instructions
 
 1. Clone or download this repository.
 2. Open the project folder in your code editor.
 3. Open the Python game file.
 4. Run the application using Python.
 
-## Current Development Status
+# Current Development Status
 
 The game currently supports random number generation, input validation, proximity hints, high/low feedback, a ten-attempt limit, scoring and replay functionality.
 
@@ -104,4 +112,5 @@ Author
 
 Tamuno Godfrey
 
-GitHub: [Tamuno47](https://github.com/Tamuno47)
+GitHub: tamuno47
+GitHub: https://github.com/Tamuno47

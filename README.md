@@ -113,4 +113,4 @@ Author
 Tamuno Godfrey
 
 GitHub: tamuno47
-GitHub: https://github.com/Tamuno47
+GitHub URL: https://github.com/Tamuno47
